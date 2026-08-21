@@ -1,0 +1,13 @@
+event_id,job_id,candidate_id,event_type,occurred_at
+E00387,J004,C0397,offer_extended,2026-07-06 16:00:00
+E00243,J034,C0147,application_submitted,2026-07-10 23:00:00
+E00051,J026,C0271,offer_accepted,2026-07-11 12:00:00
+E00393,J036,C0354,application_submitted,2026-07-14 09:00:00
+E00102,J033,C0399,application_submitted,2026-07-14 11:00:00
+E00044,J012,C0152,offer_accepted,2026-07-17 16:00:00
+E00085,J031,C0049,candidate_shortlisted,2026-07-18 04:00:00
+E00391,J055,C0343,candidate_shortlisted,2026-07-19 11:00:00
+E00188,J038,C0317,application_submitted,2026-07-21 03:00:00
+E00267,J023,C0182,candidate_shortlisted,2026-07-21 17:00:00
+E00382,J045,C0102,candidate_shortlisted,2026-07-22 16:00:00
+E00115,J035,C0360,candidate_shortlisted,2026-07-24 19:00:00
